@@ -412,6 +412,90 @@
       .ssm-strip, .ssm-hdr, .ssm-subnav-in, .ssm-foot-bar { padding-left: 20px !important; padding-right: 20px !important; }
       .ssm-foot-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-left: 20px !important; padding-right: 20px !important; }
     }
+  
+    /* ── page revision: hero order, about card, workshops grid, vision banner, contacts ── */
+    .gr-title .gr-full.big { font-size: 50px; line-height: 1.12; font-weight: 700; letter-spacing: -.02em; color: #fff; max-width: none; text-wrap: wrap; order: 1; }
+    .gr-title .gr-acr.sm { font-size: 44px; line-height: 1; letter-spacing: .16em; order: 2; margin-top: 14px; }
+    .gr-about-grid.v2 { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+    .gr-brief-stats { display: grid; grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr); gap: 0 30px; margin-top: auto; padding-top: 26px; border-top: 1px solid var(--line-2); }
+    .gr-brief-stats > i { background: var(--line); }
+    .gr-stat-l { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+    .gr-pdfchip { display: inline-flex; align-items: center; gap: 12px; padding: 9px 16px 9px 10px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; transition: border-color .2s, background .2s; }
+    .gr-pdfchip:hover { border-color: var(--gold-line); background: var(--cream-2); color: var(--ink); text-decoration: none; }
+    .gr-pdfchip .ic { width: 38px; height: 38px; border-radius: 9px; background: var(--cream-3); display: flex; align-items: center; justify-content: center; color: var(--gold-d); }
+    .gr-pdfchip b { display: block; font-size: 14px; font-weight: 600; line-height: 1.3; }
+    .gr-pdfchip small { display: block; font-size: 11.5px; color: var(--muted); }
+    .gr-glance.v2 { padding: 0; }
+    .gr-notif { padding: 24px 26px 22px; }
+    .gr-notif > small { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 10px; }
+    .gr-aphoto { position: relative; flex: 1 1 auto; min-height: 320px; overflow: hidden; }
+    .gr-aphoto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gr-aphoto-x { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border-radius: 999px; border: 0; background: rgba(255,255,255,.92); color: var(--br); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+    .gr-aphoto-x:hover { background: #fff; }
+    .gr-wtabs { display: inline-flex; gap: 4px; padding: 5px; border: 1px solid var(--line); border-radius: 999px; background: #fff; margin-top: 22px; }
+    .gr-wtab { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; }
+    .gr-wtab .n { min-width: 24px; height: 24px; border-radius: 999px; background: var(--cream-3); color: var(--br); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+    .gr-wtab[aria-pressed="true"] { background: var(--br); color: #fff; }
+    .gr-wtab[aria-pressed="true"] .n { background: var(--gold); color: var(--br); }
+    .gr-wbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 22px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .gr-wsearch { position: relative; flex: 0 1 320px; }
+    .gr-wsearch .msym { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); font-size: 21px; color: var(--muted); pointer-events: none; }
+    .gr-wsearch input { width: 100%; box-sizing: border-box; height: 46px; padding: 0 18px 0 50px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; font-size: 14px; color: var(--ink); }
+    .gr-wfilters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .gr-wfilters label { font-size: 14px; font-weight: 600; color: var(--ink); }
+    .gr-wsel { position: relative; }
+    .gr-wsel select { appearance: none; -webkit-appearance: none; height: 46px; min-width: 176px; box-sizing: border-box; padding: 0 44px 0 18px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); cursor: pointer; }
+    .gr-wsel.date select { padding-left: 54px; min-width: 200px; }
+    .gr-wsel .lead { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--br-3); pointer-events: none; }
+    .gr-wsel .chev { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--ink); pointer-events: none; }
+    .gr-wgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--g); margin-top: 22px; align-items: start; }
+    .gr-wcard { display: grid; grid-template-columns: 180px minmax(0, 1fr); overflow: hidden; padding: 0; }
+    .gr-wmedia { position: relative; min-height: 248px; background: radial-gradient(circle at 50% 50%, #7A5A2A 0%, #4A3520 45%, #2E2216 100%); display: flex; align-items: center; justify-content: center; }
+    .gr-wmedia img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gr-wmedia .msym { font-size: 52px; color: var(--gold); }
+    .gr-wbody { padding: 18px 22px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .gr-wtag { align-self: flex-start; display: inline-flex; align-items: center; padding: 4px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; color: #fff; }
+    .gr-wtag.gov { background: #6B4A2F; } .gr-wtag.agri { background: #2E7D4A; } .gr-wtag.health { background: #B83A48; }
+    .gr-wtitle { font-size: 17px; line-height: 1.38; font-weight: 600; color: var(--ink); margin: 0; text-wrap: balance; }
+    .gr-wdesc { font-size: 14px; line-height: 1.6; color: var(--body); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .gr-wrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; font-size: 13.5px; color: var(--body); }
+    .gr-wrow span, .gr-wrow a { display: inline-flex; align-items: center; gap: 8px; }
+    .gr-wrow .msym { font-size: 18px; color: var(--muted); }
+    .gr-wrow a { color: var(--br-3); font-weight: 600; }
+    .gr-wfoot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line-2); }
+    .gr-wfoot small { font-size: 12px; font-weight: 600; color: var(--body); }
+    .gr-wmore { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 6px 0; font: inherit; font-size: 14px; font-weight: 600; color: var(--br-3); cursor: pointer; white-space: nowrap; }
+    .gr-wmore .msym { font-size: 20px; transition: transform .3s var(--ease); }
+    .gr-wmore[aria-expanded="true"] .msym { transform: rotate(90deg); }
+    .gr-wdetail { grid-column: 1 / -1; padding: 6px 22px 22px 22px; border-top: 1px solid var(--line-2); display: flex; flex-direction: column; gap: 14px; }
+    .gr-wdetail p { font-size: 14.5px; line-height: 1.75; color: var(--body); margin: 0; }
+    .gr-vision.wide { padding: 34px 44px; gap: 44px; border-radius: 18px; margin-top: 22px; }
+    .gr-vision.wide .gr-vision-cover { width: 205px; }
+    .gr-vision.wide .gr-vision-m { flex: 0 1 640px; }
+    .gr-vision.wide .gr-vision-m h4 { font-size: 34px; }
+    .gr-vision.wide .gr-vision-m p { font-size: 16px; }
+    .gr-ncards { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--g); margin-top: 40px; align-items: stretch; }
+    .gr-ncard { position: relative; overflow: hidden; padding: 30px 28px 26px; }
+    .gr-ncard::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: #E9B23C; }
+    .gr-ncard.niti::before { background: linear-gradient(90deg, #5A3D22, #B07C2C); }
+    .gr-ncard-h { display: flex; align-items: center; gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--line-2); }
+    .gr-ncard-h .ic { width: 40px; height: 40px; border-radius: 10px; background: var(--cream-3); display: flex; align-items: center; justify-content: center; color: var(--gold-d); }
+    .gr-ncard-h b { font-size: 17px; font-weight: 600; color: var(--ink); }
+    .gr-ncard-h .cnt { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--br); background: var(--cream-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
+    .gr-ncard .gr-people { margin-top: 20px; }
+    @media (max-width: 1099px) {
+      .gr-wgrid, .gr-ncards { grid-template-columns: minmax(0, 1fr); }
+      .gr-about-grid.v2 { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .gr-title .gr-full.big { font-size: 36px; }
+      .gr-title .gr-acr.sm { font-size: 32px; }
+      .gr-wcard { grid-template-columns: minmax(0, 1fr); }
+      .gr-wmedia { min-height: 160px; }
+      .gr-brief-stats { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+      .gr-brief-stats > i { display: none; }
+      .gr-vision.wide { padding: 26px 22px; }
+    }
   </style>
 </helmet>
 
@@ -468,8 +552,8 @@
         <div>
           <span class="gr-pill"><span class="msym" aria-hidden="true" style="font-size: 16px">account_balance</span>State Institution for Transformation</span>
           <h1 class="gr-title" id="hero-title">
-            <span class="gr-acr">GRIT</span>
-            <span class="gr-full">Gujarat Rajya Institution for Transformation</span>
+            <span class="gr-full big">Gujarat Rajya Institution for Transformation</span>
+            <span class="gr-acr sm">GRIT</span>
           </h1>
           <div class="gr-tri" aria-hidden="true"></div>
           <div class="gr-facts">
@@ -497,35 +581,35 @@
   <section id="about" class="gr-sec" aria-labelledby="about-h">
     <div class="gr-wrap">
       <div data-reveal=""><span class="gr-eyebrow">About SIT</span><h2 class="gr-h2" id="about-h">Gujarat's apex <em>policy think tank</em></h2></div>
-      <div class="gr-about-grid">
+      <div class="gr-about-grid v2">
         <div class="gr-card gr-brief" data-reveal="">
           <p class="gr-lead">{{ brief }}</p>
-          <div class="gr-brief-foot">
-            <div class="gr-align">
-              <span>Aligned with</span>
-              <span class="gr-tag"><span class="msym" aria-hidden="true">flag</span>Viksit Gujarat @2047</span>
-              <span class="gr-tag"><span class="msym" aria-hidden="true">flag</span>Viksit Bharat @2047</span>
+          <div class="gr-brief-stats">
+            <div>
+              <span class="gr-stat-l">Project Implementation Unit (PIU)</span>
+              <div style="display: flex; align-items: center; gap: 16px">
+                <span style="font-size: 52px; line-height: 1; font-weight: 700; color: var(--br); letter-spacing: -.03em">{{ piuCount }}</span>
+                <span style="font-size: 14px; line-height: 1.5; color: var(--body)">members in the<br>Project Implementation Unit</span>
+              </div>
+            </div>
+            <i aria-hidden="true"></i>
+            <div>
+              <span class="gr-stat-l">Organization chart</span>
+              <a class="gr-pdfchip" href="{{ orgPdf.href }}" target="_blank" rel="noopener noreferrer" aria-label="View the GRIT organization chart (PDF, opens in a new tab)">
+                <span class="ic"><span class="msym" aria-hidden="true" style="font-size: 21px">picture_as_pdf</span></span>
+                <span><b>View PDF</b><small>{{ orgPdf.pagesMeta }}</small></span>
+              </a>
             </div>
           </div>
         </div>
-        <aside class="gr-card gr-glance" aria-label="GRIT at a glance" data-reveal="">
-          <div class="gr-glance-row">
-            <small>SIT website</small>
-            <a class="gr-btn dark" style="width: 100%; box-sizing: border-box" href="{{ siteUrl }}" target="_blank" rel="noopener noreferrer">{{ siteLabel }}<span class="msym" aria-hidden="true" style="font-size: 19px">open_in_new</span></a>
-          </div>
-          <div class="gr-glance-row">
-            <small>Government Resolution (GR)</small>
-            <span class="gr-badge"><span class="msym" aria-hidden="true">check_circle</span>GR issued · {{ gr.date }}</span>
-            <p class="gr-grno"><b>GR No.</b> {{ gr.no }}<br>{{ gr.dept }}</p>
+        <aside class="gr-card gr-glance v2" aria-label="Notification document and photo" data-reveal="">
+          <div class="gr-notif">
+            <small>Notification Document</small>
             <a class="gr-btn line" style="width: 100%; box-sizing: border-box" href="{{ gr.href }}" target="_blank" rel="noopener noreferrer"><span class="msym" aria-hidden="true" style="font-size: 19px">picture_as_pdf</span>View GR · PDF, {{ gr.meta }}</a>
           </div>
-          <div class="gr-glance-row">
-            <small>Project Implementation Unit (PIU)</small>
-            <div style="display: flex; align-items: center; gap: 16px">
-              <span style="font-size: 52px; line-height: 1; font-weight: 700; color: var(--br); letter-spacing: -.03em">{{ piuCount }}</span>
-              <span style="font-size: 14px; line-height: 1.5; color: var(--body)">members in the<br>Project Implementation Unit</span>
-            </div>
-            <a class="gr-link" style="margin-top: 16px" href="#org-chart">See staff structure<span class="msym" aria-hidden="true" style="font-size: 18px">arrow_downward</span></a>
+          <div class="gr-aphoto">
+            <img src="{{ aboutPhoto.src }}" alt="{{ aboutPhoto.alt }}" loading="lazy">
+            <button type="button" class="gr-aphoto-x" onClick="{{ aboutPhoto.open }}" aria-label="View photo full screen: {{ aboutPhoto.caption }}"><span class="msym" aria-hidden="true" style="font-size: 22px">zoom_out_map</span></button>
           </div>
         </aside>
       </div>
@@ -541,181 +625,16 @@
         </sc-for>
       </div>
 
-      <div style="margin-top: 64px" data-reveal=""><h3 class="gr-h3">SIT photos</h3></div>
-      <div class="gr-mosaic" data-reveal="">
-        <sc-for list="{{ photos }}" as="p" hint-placeholder-count="5">
-          <button type="button" class="{{ p.cls }}" onClick="{{ p.open }}" aria-label="{{ p.label }}">
-            <img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy">
-            <span class="gr-photo-zoom" aria-hidden="true"><span class="msym">zoom_out_map</span></span>
-            <span class="gr-photo-cap">{{ p.caption }}</span>
-          </button>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ 3 · Organizational structure ══ -->
-  <section id="organization" class="gr-sec tint" aria-labelledby="org-h">
-    <div class="gr-wrap">
-      <div data-reveal=""><span class="gr-eyebrow">Organization</span><h2 class="gr-h2" id="org-h">Organizational <em>structure</em></h2></div>
-
-      <div style="margin-top: 40px" data-reveal=""><h3 class="gr-h3">Leadership</h3></div>
-      <div class="gr-leaders">
-        <sc-for list="{{ leaders }}" as="l" hint-placeholder-count="4">
-          <div class="gr-card gr-leader" data-reveal="" style="transition-delay: {{ l.delay }}">
-            <span class="gr-av" aria-hidden="true">{{ l.initials }}</span>
-            <div><b>{{ l.name }}</b><span class="r">{{ l.role }}</span></div>
-          </div>
-        </sc-for>
-      </div>
-
-      <div class="gr-stack">
-        <!-- Nodal contacts -->
-        <div class="gr-card gr-pad" data-reveal="">
-          <h3 class="gr-card-h"><span class="msym" aria-hidden="true">contact_mail</span>Nodal contacts</h3>
-          <div class="gr-contacts">
-            <sc-for list="{{ contactGroups }}" as="g" hint-placeholder-count="2">
-              <div class="{{ g.cls }}">
-                <small>{{ g.title }}</small>
-                <div class="gr-people" style="--n: {{ g.n }}">
-                  <sc-for list="{{ g.people }}" as="c" hint-placeholder-count="2">
-                    <div class="gr-contact">
-                      <span class="gr-av" aria-hidden="true">{{ c.initials }}</span>
-                      <div class="gr-contact-m">
-                        <b>{{ c.name }}</b>
-                        <small>{{ c.role }}</small>
-                        <a href="{{ c.mailto }}">{{ c.email }}</a>
-                      </div>
-                      <button type="button" class="gr-copy" onClick="{{ c.copy }}" aria-label="{{ c.copyLabel }}"><span class="msym" aria-hidden="true" style="font-size: 20px">content_copy</span></button>
-                    </div>
-                  </sc-for>
-                </div>
-              </div>
-            </sc-for>
-          </div>
-        </div>
-
-        <!-- Governance (from the GR) -->
-        <div class="gr-card gr-pad" data-reveal="">
-          <h3 class="gr-card-h"><span class="msym" aria-hidden="true">gavel</span>Governance</h3>
-          <p class="gr-cap">As set out in the Government Resolution dated {{ gr.date }}. GRIT is to be registered as an Autonomous Society (Grant-in-aid) under the {{ gr.dept }}.</p>
-          <div class="gr-gov-cols">
-            <sc-for list="{{ governance }}" as="g" hint-placeholder-count="2">
-              <div class="gr-grp">
-                <small>{{ g.title }}</small>
-                <span class="gr-gov-meet"><span class="msym" aria-hidden="true" style="font-size: 15px">event_repeat</span>{{ g.meets }}</span>
-                <dl class="gr-dl">
-                  <sc-for list="{{ g.rows }}" as="r" hint-placeholder-count="4">
-                    <div><dt>{{ r.role }}</dt><dd>{{ r.who }}</dd></div>
-                  </sc-for>
-                </dl>
-              </div>
-            </sc-for>
-          </div>
-        </div>
-
-      <!-- Organization chart (GRIT staff structure) -->
-      <div class="gr-card gr-pad" id="org-chart" style="scroll-margin-top: 96px" data-reveal="">
-        <div class="gr-chart-head">
-          <div>
-            <h3 class="gr-card-h"><span class="msym" aria-hidden="true">account_tree</span>Organization chart</h3>
-            <p class="gr-cap">GRIT staff structure</p>
-          </div>
-          <a class="gr-btn line" href="{{ orgPdf.href }}" target="_blank" rel="noopener noreferrer"><span class="msym" aria-hidden="true" style="font-size: 19px">picture_as_pdf</span>Original chart · PDF, {{ orgPdf.meta }}</a>
-        </div>
-        <div class="gr-key" role="group" aria-label="Chart key">
-          <span class="gr-key-t">Staffing type</span>
-          <ul class="gr-legend">
-            <li><span class="gr-sw st-reg"></span>Regular</li>
-            <li><span class="gr-sw st-post"></span>Post-retirement</li>
-            <li><span class="gr-sw st-cons"></span>Consultant</li>
-            <li><span class="gr-sw st-add"></span>Additional charge</li>
-          </ul>
-          <span class="gr-key-n">Numbers such as <b>1+2</b> are staffing figures exactly as shown in the original chart.</span>
-        </div>
-          <ul class="gr-tree" aria-label="GRIT staff structure">
-            <li>
-              <div class="gr-pair">
-                <div class="gr-node primary has-st st-post">
-                  <span class="ic"><span class="msym" aria-hidden="true">person</span></span>
-                  <span><b>CEO</b><small>Chief Executive Officer</small><span class="gr-meta"><span class="gr-st st-post">Post-retirement</span></span></span>
-                </div>
-                <span class="gr-pair-link" aria-hidden="true"></span>
-                <div class="gr-node has-st st-reg">
-                  <span class="ic"><span class="msym" aria-hidden="true">corporate_fare</span></span>
-                  <span><b>Secretary, Planning</b><span class="gr-meta"><span class="gr-st st-reg">Regular</span></span></span>
-                </div>
-              </div>
-              <ul>
-                <li>
-                  <div class="gr-node has-st st-post">
-                    <span class="ic"><span class="msym" aria-hidden="true">badge</span></span>
-                    <span><b>Deputy CEO</b><small>DyCEO</small><span class="gr-meta"><span class="gr-st st-post">Post-retirement</span></span></span>
-                  </div>
-                </li>
-                <li>
-                  <div class="gr-node has-st st-add">
-                    <span class="ic"><span class="msym" aria-hidden="true">badge</span></span>
-                    <span><b>Joint CEO</b><small>Jt. CEO</small><span class="gr-meta"><span class="gr-st st-add">Additional charge</span></span></span>
-                  </div>
-                  <ul>
-                    <li>
-                      <div class="gr-node has-st st-reg">
-                        <span class="ic"><span class="msym" aria-hidden="true">admin_panel_settings</span></span>
-                        <span><b>Admin Unit</b><span class="gr-meta"><span class="gr-st st-reg">Regular</span><span class="gr-str">1+2</span></span></span>
-                      </div>
-                    </li>
-                    <li>
-                      <div class="gr-node has-st st-reg">
-                        <span class="ic"><span class="msym" aria-hidden="true">receipt_long</span></span>
-                        <span><b>Accounts Unit</b><span class="gr-meta"><span class="gr-st st-reg">Regular</span><span class="gr-str">2+1</span></span></span>
-                      </div>
-                    </li>
-                    <li>
-                      <div class="gr-node">
-                        <span class="ic"><span class="msym" aria-hidden="true">groups</span></span>
-                        <span><b>Project Implementation Unit (PIU)</b><small>Three specialist units</small></span>
-                      </div>
-                      <ul>
-                        <li>
-                          <div class="gr-node has-st st-cons">
-                            <span class="ic"><span class="msym" aria-hidden="true">psychology</span></span>
-                            <span><b>Subject Expert Unit (SEU)</b><span class="gr-meta"><span class="gr-st st-cons">Consultant</span><span class="gr-str">1+3 / 1+8</span></span></span>
-                          </div>
-                        </li>
-                        <li>
-                          <div class="gr-node has-st st-cons">
-                            <span class="ic"><span class="msym" aria-hidden="true">query_stats</span></span>
-                            <span><b>Data Analytics Unit (DAU)</b><span class="gr-meta"><span class="gr-st st-cons">Consultant</span><span class="gr-str">1 / 1+1</span></span></span>
-                          </div>
-                        </li>
-                        <li>
-                          <div class="gr-node has-st st-cons">
-                            <span class="ic"><span class="msym" aria-hidden="true">support_agent</span></span>
-                            <span><b>Core Support Unit (CSU)</b><span class="gr-meta"><span class="gr-st st-cons">Consultant</span><span class="gr-str">1+5</span></span></span>
-                          </div>
-                        </li>
-                      </ul>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        <div class="gr-note"><span class="msym" aria-hidden="true">compare_arrows</span><span>GRIT is set up as a <b>separate institution, parallel to the Planning Department / Body</b>.</span></div>
-      </div>
-      </div>
     </div>
   </section>
 
   <!-- ══ 4 · Activities and outputs ══ -->
   <section id="activities" class="gr-sec" aria-labelledby="act-h">
     <div class="gr-wrap">
-      <div data-reveal=""><span class="gr-eyebrow">Activities &amp; Outputs</span><h2 class="gr-h2" id="act-h">What GRIT has <em>delivered</em></h2></div>
+      <div data-reveal=""><span class="gr-eyebrow">Activities &amp; Output</span><h2 class="gr-h2" id="act-h">Output of the <em>SIT</em></h2></div>
       <nav class="gr-subnav" aria-label="Activities and outputs" data-reveal="">
         <a href="#publications"><span class="msym" aria-hidden="true">menu_book</span>Publications</a>
         <a href="#workshops"><span class="msym" aria-hidden="true">groups</span>Workshops</a>
-        <a href="#lki-activities"><span class="msym" aria-hidden="true">hub</span>LKI activities</a>
         <a href="#vision"><span class="msym" aria-hidden="true">flag</span>Vision document</a>
       </nav>
 
@@ -750,71 +669,94 @@
       <!-- Workshops -->
       <div class="gr-block" id="workshops">
         <div data-reveal=""><h3 class="gr-h3">Workshops undertaken</h3></div>
-        <div class="gr-ws-list-wrap">
-          <sc-for list="{{ workshops }}" as="w" hint-placeholder-count="3">
-            <article class="gr-card gr-ws" data-reveal="">
-              <h4 style="font-size: inherit">
-                <button type="button" class="gr-ws-btn" aria-expanded="{{ w.expanded }}" aria-controls="{{ w.panelId }}" onClick="{{ w.toggle }}">
-                  <span class="gr-ws-tile">
-                    <sc-if value="{{ w.hasDate }}"><span class="gr-ws-tm">{{ w.tileTop }}</span><span class="gr-ws-td">{{ w.tileMain }}</span></sc-if>
-                    <sc-if value="{{ w.noDate }}"><span class="msym" aria-hidden="true">event_note</span></sc-if>
-                  </span>
-                  <span class="gr-ws-main">
-                    <span class="gr-ws-title">{{ w.title }}</span>
-                    <span class="gr-ws-meta">
-                      <sc-for list="{{ w.meta }}" as="m" hint-placeholder-count="3">
-                        <span class="gr-ws-chip"><span class="msym" aria-hidden="true">{{ m.icon }}</span>{{ m.text }}</span>
-                      </sc-for>
-                    </span>
-                  </span>
-                  <span class="gr-ws-chev" aria-hidden="true"><span class="msym">expand_more</span></span>
-                </button>
-              </h4>
-              <sc-if value="{{ w.isOpen }}">
-                <div class="gr-ws-panel" id="{{ w.panelId }}">
-                  <sc-for list="{{ w.blocks }}" as="b" hint-placeholder-count="2">
-                    <sc-if value="{{ b.isP }}"><p>{{ b.text }}</p></sc-if>
-                    <sc-if value="{{ b.isList }}">
-                      <div>
-                        <sc-if value="{{ b.hasTitle }}"><div class="gr-ws-lt">{{ b.title }}</div></sc-if>
-                        <ul class="gr-ws-ul">
-                          <sc-for list="{{ b.items }}" as="it" hint-placeholder-count="4"><li>{{ it.t }}</li></sc-for>
-                        </ul>
-                      </div>
-                    </sc-if>
-                  </sc-for>
-                  <div><a class="gr-btn line" href="{{ w.url }}" target="_blank" rel="noopener noreferrer"><span class="msym" aria-hidden="true" style="font-size: 19px">photo_library</span>View photo gallery<span class="msym" aria-hidden="true" style="font-size: 18px">open_in_new</span></a></div>
-                </div>
-              </sc-if>
-            </article>
-          </sc-for>
+        <div class="gr-wtabs" role="group" aria-label="Show past or upcoming workshops">
+          <button type="button" class="gr-wtab" aria-pressed="{{ wsPastOn }}" onClick="{{ showPast }}">Past Workshops<span class="n">{{ wsPastCount }}</span></button>
+          <button type="button" class="gr-wtab" aria-pressed="{{ wsUpOn }}" onClick="{{ showUpcoming }}">Upcoming Workshops<span class="n">{{ wsUpCount }}</span></button>
         </div>
-      </div>
-
-      <!-- LKI activities + Vision -->
-      <div class="gr-two" style="margin-top: 64px">
-        <div id="lki-activities" style="scroll-margin-top: 96px; display: flex; flex-direction: column; gap: 22px" data-reveal="">
-          <h3 class="gr-h3">LKI activities</h3>
-          <div class="gr-empty" style="flex: 1">
-            <span class="ic"><span class="msym" aria-hidden="true">hub</span></span>
-            <b>No LKI activities published yet</b>
-            <p>Activities carried out with IIM Ahmedabad will be listed here as soon as they are published.</p>
-            <a class="gr-link" href="#lki">Go to LKI<span class="msym" aria-hidden="true" style="font-size: 18px">arrow_downward</span></a>
+        <div class="gr-wbar">
+          <div class="gr-wsearch">
+            <span class="msym" aria-hidden="true">search</span>
+            <input type="search" aria-label="Search for workshops" placeholder="Search for workshops…" value="{{ wsQ }}" onChange="{{ setWsQ }}">
+          </div>
+          <div class="gr-wfilters">
+            <label for="ws-sector">Sector</label>
+            <div class="gr-wsel">
+              <select id="ws-sector" value="{{ wsSector }}" onChange="{{ setWsSector }}">
+                <sc-for list="{{ wsSectors }}" as="o" hint-placeholder-count="4"><option value="{{ o.value }}">{{ o.label }}</option></sc-for>
+              </select>
+              <span class="msym chev" aria-hidden="true">expand_more</span>
+            </div>
+            <div class="gr-wsel date">
+              <span class="msym lead" aria-hidden="true">calendar_month</span>
+              <select aria-label="Filter workshops by date" value="{{ wsDate }}" onChange="{{ setWsDate }}">
+                <sc-for list="{{ wsDates }}" as="o" hint-placeholder-count="3"><option value="{{ o.value }}">{{ o.label }}</option></sc-for>
+              </select>
+              <span class="msym chev" aria-hidden="true">expand_more</span>
+            </div>
           </div>
         </div>
-        <div id="vision" style="scroll-margin-top: 96px; display: flex; flex-direction: column; gap: 22px; transition-delay: 120ms" data-reveal="">
-          <h3 class="gr-h3">Vision document</h3>
-          <div class="gr-vision" style="flex: 1">
-            <a class="gr-vision-cover" href="{{ vision.file }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="{{ vision.cover }}" alt="" loading="lazy"></a>
-            <div class="gr-vision-m">
-              <span class="k">Vision document · {{ vision.date }}</span>
-              <h4>{{ vision.title }}</h4>
-              <p>{{ vision.blurb }}</p>
-              <div class="gr-vision-meta">PDF · {{ vision.meta }}</div>
-              <div class="gr-cta">
-                <a class="gr-btn gold" href="{{ vision.file }}" target="_blank" rel="noopener noreferrer" aria-label="Read the Viksit Gujarat @2047 vision document online (PDF, opens in a new tab)"><span class="msym" aria-hidden="true" style="font-size: 19px">visibility</span>Read online</a>
-                <a class="gr-btn ghost" href="{{ vision.file }}" download="{{ vision.fileName }}" aria-label="Download the Viksit Gujarat @2047 vision document (PDF, {{ vision.size }})"><span class="msym" aria-hidden="true" style="font-size: 19px">download</span>Download</a>
-              </div>
+        <sc-if value="{{ wsHasItems }}" hint-placeholder-val="{{ true }}">
+          <div class="gr-wgrid">
+            <sc-for list="{{ wsCards }}" as="w" hint-placeholder-count="3">
+              <article class="gr-card gr-wcard" data-reveal="">
+                <div class="gr-wmedia">
+                  <sc-if value="{{ w.hasImg }}"><img src="{{ w.img }}" alt="{{ w.imgAlt }}" loading="lazy"></sc-if>
+                  <sc-if value="{{ w.noImg }}"><span class="msym" aria-hidden="true">{{ w.icon }}</span></sc-if>
+                </div>
+                <div class="gr-wbody">
+                  <span class="gr-wtag {{ w.tone }}">{{ w.sector }}</span>
+                  <h4 class="gr-wtitle">{{ w.title }}</h4>
+                  <p class="gr-wdesc">{{ w.desc }}</p>
+                  <div class="gr-wrow">
+                    <span><span class="msym" aria-hidden="true">calendar_month</span>{{ w.date }}</span>
+                    <a href="{{ w.url }}" target="_blank" rel="noopener noreferrer"><span class="msym" aria-hidden="true" style="color: var(--br-3)">photo_library</span>Photo gallery</a>
+                  </div>
+                  <div class="gr-wfoot">
+                    <small>{{ w.by }}</small>
+                    <button type="button" class="gr-wmore" aria-expanded="{{ w.expanded }}" aria-controls="{{ w.panelId }}" onClick="{{ w.toggle }}">View Details<span class="msym" aria-hidden="true">chevron_right</span></button>
+                  </div>
+                </div>
+                <sc-if value="{{ w.isOpen }}">
+                  <div class="gr-wdetail" id="{{ w.panelId }}">
+                    <sc-for list="{{ w.blocks }}" as="b" hint-placeholder-count="2">
+                      <sc-if value="{{ b.isP }}"><p>{{ b.text }}</p></sc-if>
+                      <sc-if value="{{ b.isList }}">
+                        <div>
+                          <sc-if value="{{ b.hasTitle }}"><div class="gr-ws-lt">{{ b.title }}</div></sc-if>
+                          <ul class="gr-ws-ul">
+                            <sc-for list="{{ b.items }}" as="it" hint-placeholder-count="4"><li>{{ it.t }}</li></sc-for>
+                          </ul>
+                        </div>
+                      </sc-if>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </article>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ wsNoItems }}">
+          <div class="gr-empty" style="margin-top: 22px; min-height: 220px">
+            <span class="ic"><span class="msym" aria-hidden="true">event_upcoming</span></span>
+            <b>{{ wsEmptyTitle }}</b>
+            <p>{{ wsEmptyText }}</p>
+          </div>
+        </sc-if>
+      </div>
+
+      <!-- Vision document -->
+      <div class="gr-block" id="vision" style="scroll-margin-top: 96px">
+        <div data-reveal=""><h3 class="gr-h3">Vision document</h3></div>
+        <div class="gr-vision wide" data-reveal="">
+          <a class="gr-vision-cover" href="{{ vision.file }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="{{ vision.cover }}" alt="" loading="lazy"></a>
+          <div class="gr-vision-m">
+            <span class="k">Vision document · {{ vision.date }}</span>
+            <h4>{{ vision.title }}</h4>
+            <p>{{ vision.blurb }}</p>
+            <div class="gr-vision-meta">PDF · {{ vision.meta }}</div>
+            <div class="gr-cta">
+              <a class="gr-btn gold" href="{{ vision.file }}" target="_blank" rel="noopener noreferrer" aria-label="Read the Viksit Gujarat @2047 vision document online (PDF, opens in a new tab)"><span class="msym" aria-hidden="true" style="font-size: 19px">visibility</span>Read online</a>
+              <a class="gr-btn ghost" href="{{ vision.file }}" download="{{ vision.fileName }}" aria-label="Download the Viksit Gujarat @2047 vision document (PDF, {{ vision.size }})"><span class="msym" aria-hidden="true" style="font-size: 19px">download</span>Download</a>
             </div>
           </div>
         </div>
@@ -859,6 +801,37 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 6 · Contact ══ -->
+  <section id="contact" class="gr-sec" aria-labelledby="contact-h">
+    <div class="gr-wrap">
+      <div data-reveal=""><span class="gr-eyebrow">Contact</span><h2 class="gr-h2" id="contact-h">Nodal <em>contacts</em></h2></div>
+      <div class="gr-ncards">
+        <sc-for list="{{ contactCards }}" as="g" hint-placeholder-count="2">
+          <div class="gr-card gr-ncard {{ g.cls }}" data-reveal="">
+            <div class="gr-ncard-h">
+              <span class="ic"><span class="msym" aria-hidden="true" style="font-size: 21px">{{ g.icon }}</span></span>
+              <b>{{ g.title }}</b>
+              <span class="cnt">{{ g.count }}</span>
+            </div>
+            <div class="gr-people" style="--n: {{ g.n }}">
+              <sc-for list="{{ g.people }}" as="c" hint-placeholder-count="2">
+                <div class="gr-contact">
+                  <span class="gr-av" aria-hidden="true">{{ c.initials }}</span>
+                  <div class="gr-contact-m">
+                    <b>{{ c.name }}</b>
+                    <small>{{ c.role }}</small>
+                    <a href="{{ c.mailto }}">{{ c.email }}</a>
+                  </div>
+                  <button type="button" class="gr-copy" onClick="{{ c.copy }}" aria-label="{{ c.copyLabel }}"><span class="msym" aria-hidden="true" style="font-size: 20px">content_copy</span></button>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
       </div>
     </div>
   </section>
@@ -945,7 +918,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { active: '', progress: 0, showTop: false, openWs: 0, lb: -1, toast: '' };
+  state = { active: '', progress: 0, showTop: false, openWs: -1, lb: -1, toast: '', wsTab: 'past', wsQ: '', wsSector: 'all', wsDate: 'all' };
   stateMapRef = React.createRef();
   rootRef = React.createRef();
   lbCloseRef = React.createRef();
@@ -986,7 +959,7 @@ class Component extends DCLogic {
         { name: 'Ms. Ardra Agarwal, IAS', role: 'Planning Secretary' }
       ],
       contactGroups: [
-        { title: 'SIT nodal', people: [ { name: 'Ms. Tejal Parmar', role: 'SIT Nodal', email: 'gritoffice@gujarat.gov.in' } ] },
+        { title: 'SIT Nodal', people: [ { name: 'Ms. Tejal Parmar', role: 'SIT Nodal', email: 'gritoffice@gujarat.gov.in' } ] },
         { title: 'NITI Aayog contacts', people: [
           { name: 'Ms. Anna Roy', role: 'PD, NITI Aayog', email: 'annaroy@nic.in' },
           { name: 'Radhika Sarda', role: 'NITI Aayog', email: 'radhika.sarda@niti.gov.in' }
@@ -1065,7 +1038,7 @@ class Component extends DCLogic {
       root.classList.remove('gr-js');
     }
 
-    this.sectionIds = ['about', 'organization', 'activities', 'lki'];
+    this.sectionIds = ['about', 'activities', 'lki', 'contact'];
     this.ticking = false;
     this.onScroll = () => {
       if (this.ticking) return;
@@ -1271,7 +1244,7 @@ class Component extends DCLogic {
     const s = this.state;
     const pad2 = n => (n < 10 ? '0' : '') + n;
 
-    const navDefs = [['about', 'About SIT'], ['organization', 'Organization'], ['activities', 'Activities & Outputs'], ['lki', 'LKI']];
+    const navDefs = [['about', 'About SIT'], ['activities', 'Activities & Output'], ['lki', 'LKI'], ['contact', 'Contact']];
 
     const photos = d.photos.map((p, i) => ({
       src: p.src, alt: p.alt, caption: p.caption,
@@ -1299,6 +1272,44 @@ class Component extends DCLogic {
       };
     });
 
+
+    // workshop cards: sector, display date, organisers and picture for each workshop, in data order
+    const wsExtra = [
+      { sector: 'Governance', tone: 'gov', date: '27th–28th Mar, 2025', year: '2025', by: 'By DMEO, NITI Aayog & GRIT', img: d.photos[0].src, imgAlt: d.photos[0].alt },
+      { sector: 'Agriculture', tone: 'agri', date: '26th Mar, 2025', year: '2025', by: 'By GAIC & GRIT', icon: 'agriculture' },
+      { sector: 'Health & Nutrition', tone: 'health', date: 'Date not published', year: 'none', by: 'By WCD Dept., Govt. of Gujarat & GRIT', icon: 'child_care' }
+    ];
+    const wsTab = s.wsTab || 'past';
+    const wsQ = s.wsQ || '';
+    const wsSector = s.wsSector || 'all';
+    const wsDate = s.wsDate || 'all';
+    const q = wsQ.trim().toLowerCase();
+    const wsAll = d.workshops.map((w, i) => {
+      const x = wsExtra[i] || { sector: 'Workshop', tone: 'gov', date: 'Date not published', year: 'none', by: 'By GRIT', icon: 'groups' };
+      const firstP = (w.blocks.find(b => b.p) || {}).p || '';
+      const open = s.openWs === i;
+      return {
+        i, title: w.title, desc: firstP, url: w.url,
+        sector: x.sector, tone: x.tone, date: x.date, year: x.year, by: x.by,
+        hasImg: !!x.img, noImg: !x.img, img: x.img || '', imgAlt: x.imgAlt || '', icon: x.icon || 'groups',
+        isOpen: open, expanded: open ? 'true' : 'false', panelId: 'ws-panel-' + i,
+        toggle: () => this.setState(st => ({ openWs: st.openWs === i ? -1 : i })),
+        blocks: w.blocks.map(b => ({
+          isP: !!b.p, text: b.p || '',
+          isList: !!b.list, hasTitle: !!b.title, title: b.title || '',
+          items: (b.list || []).map(t => ({ t }))
+        }))
+      };
+    });
+    const wsUpcoming = [];
+    const wsBase = wsTab === 'past' ? wsAll : wsUpcoming;
+    const wsCards = wsBase.filter(w =>
+      (!q || (w.title + ' ' + w.desc + ' ' + w.by).toLowerCase().indexOf(q) >= 0) &&
+      (wsSector === 'all' || w.sector === wsSector) &&
+      (wsDate === 'all' || w.year === wsDate));
+    const sectorOpts = [{ value: 'all', label: 'All' }].concat(Array.from(new Set(wsAll.map(w => w.sector))).map(v => ({ value: v, label: v })));
+    const dateOpts = [{ value: 'all', label: 'All dates' }, { value: '2025', label: '2025' }, { value: 'none', label: 'Date not published' }];
+
     const lkiNodal = this.person(d.lkiNodal);
 
     return {
@@ -1321,6 +1332,29 @@ class Component extends DCLogic {
         return { title: g.title, cls: 'gr-grp gr-span-' + n, n: String(n), people: g.people.map(p => this.person(p)) };
       }),
       lkiNodal,
+      aboutPhoto: { src: d.photos[0].src, alt: d.photos[0].alt, caption: d.photos[0].caption, open: () => this.openPhoto(0) },
+      contactCards: d.contactGroups.map((g, gi) => {
+        const n = Math.max(1, Math.min(g.people.length, 3));
+        return { title: g.title, cls: gi === 0 ? 'sit' : 'niti', icon: gi === 0 ? 'account_balance' : 'groups', n: String(n),
+          count: g.people.length + (g.people.length === 1 ? ' contact' : ' contacts'), people: g.people.map(p => this.person(p)) };
+      }),
+      wsPastOn: wsTab === 'past' ? 'true' : 'false',
+      wsUpOn: wsTab === 'upcoming' ? 'true' : 'false',
+      wsPastCount: String(wsAll.length),
+      wsUpCount: String(wsUpcoming.length),
+      showPast: () => this.setState({ wsTab: 'past' }),
+      showUpcoming: () => this.setState({ wsTab: 'upcoming' }),
+      wsQ, wsSector, wsDate,
+      setWsQ: e => this.setState({ wsQ: e.target.value }),
+      setWsSector: e => this.setState({ wsSector: e.target.value }),
+      setWsDate: e => this.setState({ wsDate: e.target.value }),
+      wsSectors: sectorOpts,
+      wsDates: dateOpts,
+      wsCards,
+      wsHasItems: wsCards.length > 0,
+      wsNoItems: wsCards.length === 0,
+      wsEmptyTitle: wsTab === 'upcoming' ? 'No upcoming workshops' : 'No workshops match',
+      wsEmptyText: wsTab === 'upcoming' ? 'Upcoming workshops by GRIT will be listed here once they are announced.' : 'Try another search term, sector or date.',
       pubs: d.publications.map((p, i) => ({
         type: p.type, date: p.date, title: p.title,
         subtitle: p.subtitle || '', hasSub: !!p.subtitle,
@@ -1331,7 +1365,7 @@ class Component extends DCLogic {
         delay: i * 80 + 'ms'
       })),
       gr: { no: d.gr.no, date: d.gr.date, dept: d.gr.dept, href: d.gr.file, meta: d.gr.pages + ' pages · ' + d.gr.size },
-      orgPdf: { href: d.orgPdf.file, meta: d.orgPdf.size },
+      orgPdf: { href: d.orgPdf.file, meta: d.orgPdf.size, pagesMeta: d.orgPdf.pages + (d.orgPdf.pages === 1 ? ' page' : ' pages') + ' · ' + d.orgPdf.size },
       vision: {
         title: d.vision.title, date: d.vision.date, blurb: d.vision.blurb, cover: d.vision.cover,
         file: d.vision.file, fileName: d.vision.file.split('/').pop(), size: d.vision.size,
